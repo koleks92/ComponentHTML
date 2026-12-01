@@ -94,4 +94,3 @@ document.addEventListener('click', e => {
 - Event listeners for component elements must be added after loading, inside `loadComponents`, after the `await Promise.all(...)`.
 - Pages in subfolders need absolute paths: `data-component="/components/nav.html"`.
 - Content is added by JavaScript, so search engines that don't run JS won't see it.
- # ComponentHTML
